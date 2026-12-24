@@ -87,9 +87,8 @@ flutter run -d chrome
 | `blocks/` | Temporary SPIMI blocks |
 | `final_index.json` | Inverted index (term → postings) |
 | `doc_map.json` | Document IDs and page titles |
-| `forward_index.json`, `forward_index.db` | Terms of each document |
+| `forward_index.jsonl`, `forward_index.db` | Terms of each document |
 | `term_offsets.json` | Byte positions for fast term lookup |
 | `term_stats.json` | Term and document frequencies |
 | `index_stats.json` | Statistics of the whole collection |
 | `tokenizer_config.json` | Tokenizer settings |
-| `bm25_params.json` | BM25 `k1` and `b` |
