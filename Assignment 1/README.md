@@ -29,19 +29,16 @@ A complete Information Retrieval system that indexes and searches the Portuguese
 Assignment 1/
 ├── backend/
 │   ├── core/              # memory monitor, logger, base models
-│   ├── entrypoints/
-│   │   ├── cli.py         # indexing
-│   │   ├── asgi.py        # FastAPI app
-│   │   ├── server.py      # Uvicorn setup
-│   │   └── routes/        # health check, search, response models
-│   ├── src/
-│   │   ├── indexer/       # spimi.py, tokenizer.py
-│   │   ├── searcher/      # bm25_searcher.py, relevance_feedback.py, demo.py
-│   │   └── corpus_loader.py
-│   ├── index_data/        # generated index
-│   ├── requirements.txt
-│   └── pyproject.toml
-└── web/                   # Flutter web client
+│   ├── entrypoints/       # cli.py, asgi.py, server.py
+│   │   └── api/           # FastAPI app, models and routes
+│   └── src/
+│       ├── indexer/       # SPIMI, tokenizer, forward index
+│       └── searcher/      # BM25, relevance feedback
+├── index_data/            # generated index
+│   └── blocks/            # temporary SPIMI blocks
+└── web/                   # Flutter app
+    ├── lib/               # app code
+    └── web/               # icons and index.html
 ```
 
 ## How to run
