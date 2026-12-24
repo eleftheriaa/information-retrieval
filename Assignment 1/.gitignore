@@ -1,0 +1,5 @@
+*.json
+*.jsonl
+*.arrow
+*.db
+*.DS_Store
