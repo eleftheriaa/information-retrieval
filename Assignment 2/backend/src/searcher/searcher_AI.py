@@ -1,4 +1,4 @@
-#  variables.
+
 """Enhanced BM25 Searcher with AI capabilities.
 
 Integrates neural reranking and answer generation with the existing BM25 searcher.
