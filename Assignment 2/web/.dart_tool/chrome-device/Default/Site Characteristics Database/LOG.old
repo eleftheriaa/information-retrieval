@@ -1,3 +1,13 @@
-2025/11/13-09:08:59.791 396198 Reusing MANIFEST /private/var/folders/g1/v4bjvmf907759ynmgzqlncjc0000gn/T/flutter_tools.gyq1bS/flutter_tools_chrome_device.YXs9we/Default/Site Characteristics Database/MANIFEST-000001
-2025/11/13-09:08:59.791 396198 Recovering log #3
-2025/11/13-09:08:59.791 396198 Reusing old log /private/var/folders/g1/v4bjvmf907759ynmgzqlncjc0000gn/T/flutter_tools.gyq1bS/flutter_tools_chrome_device.YXs9we/Default/Site Characteristics Database/000003.log 
+2026/12/24-14:49:51.254 5fd4 Reusing MANIFEST C:\Users\30697\AppData\Local\Temp\flutter_tools.b24e4379\flutter_tools_chrome_device.c003fb1e\Default\Site Characteristics Database/MANIFEST-000001
+2026/12/24-14:49:51.260 5d68 Compacting 8@0 + 0@1 files
+2026/12/24-14:49:51.428 5d68 Generated table #25@0: 5 keys, 382 bytes
+2026/12/24-14:49:51.428 5d68 Compacted 8@0 + 0@1 files => 382 bytes
+2026/12/24-14:49:51.457 5d68 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/24-14:49:51.479 5d68 Delete type=2 #11
+2026/12/24-14:49:51.479 5d68 Delete type=2 #12
+2026/12/24-14:49:51.480 5d68 Delete type=2 #13
+2026/12/24-14:49:51.480 5d68 Delete type=2 #18
+2026/12/24-14:49:51.480 5d68 Delete type=2 #19
+2026/12/24-14:49:51.481 5d68 Delete type=2 #20
+2026/12/24-14:49:51.481 5d68 Delete type=2 #21
+2026/12/24-14:49:51.506 5d68 Delete type=2 #22

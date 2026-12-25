@@ -1,10 +1,22 @@
-2025/11/15-00:41:17.564 40ef9a Reusing MANIFEST /private/var/folders/g1/v4bjvmf907759ynmgzqlncjc0000gn/T/flutter_tools.SE9SSt/flutter_tools_chrome_device.TXbfXB/Default/Local Storage/leveldb/MANIFEST-000001
-2025/11/15-00:41:17.565 40ef9a Recovering log #25
-2025/11/15-00:41:17.566 40ef9a Reusing old log /private/var/folders/g1/v4bjvmf907759ynmgzqlncjc0000gn/T/flutter_tools.SE9SSt/flutter_tools_chrome_device.TXbfXB/Default/Local Storage/leveldb/000025.log 
-2025/11/15-00:41:17.566 40ef9a Delete type=0 #4
-2025/11/15-00:41:17.566 40ef9a Delete type=0 #14
-2025/11/15-00:41:17.566 40ef9a Delete type=0 #3
-2025/11/15-00:41:17.566 40ef9a Delete type=2 #7
-2025/11/15-00:41:17.566 40ef9a Delete type=0 #18
-2025/11/15-00:41:17.566 40ef9a Delete type=0 #8
-2025/11/15-00:41:17.566 40ef9a Delete type=0 #21
+2026/12/24-17:25:30.719 4e2c Reusing MANIFEST C:\Users\30697\AppData\Local\Temp\flutter_tools.12908964\flutter_tools_chrome_device.f0f18707\Default\Local Storage\leveldb/MANIFEST-000001
+2026/12/24-17:25:30.725 4e2c Recovering log #3
+2026/12/24-17:25:30.725 4e2c Level-0 table #3: started
+2026/12/24-17:25:30.735 4e2c Level-0 table #3: 120 bytes OK
+2026/12/24-17:25:30.736 4e2c Recovering log #4
+2026/12/24-17:25:30.742 4e2c Level-0 table #4: started
+2026/12/24-17:25:30.759 4e2c Level-0 table #4: 529781 bytes OK
+2026/12/24-17:25:30.761 4e2c Recovering log #8
+2026/12/24-17:25:30.761 4e2c Level-0 table #5: started
+2026/12/24-17:25:30.762 4e2c Level-0 table #5: 0 bytes OK
+2026/12/24-17:25:30.763 4e2c Recovering log #11
+2026/12/24-17:25:30.768 4e2c Reusing old log C:\Users\30697\AppData\Local\Temp\flutter_tools.12908964\flutter_tools_chrome_device.f0f18707\Default\Local Storage\leveldb/000011.log 
+2026/12/24-17:25:30.772 4e2c Delete type=0 #3
+2026/12/24-17:25:30.772 4e2c Delete type=0 #4
+2026/12/24-17:25:30.772 4e2c Delete type=2 #7
+2026/12/24-17:25:30.772 4e2c Delete type=0 #8
+2026/12/24-17:25:30.772 4e2c Delete type=2 #10
+2026/12/24-17:25:30.772 4e2c Delete type=2 #12
+2026/12/24-17:25:30.772 4e2c Delete type=2 #16
+2026/12/24-17:25:30.772 4e2c Delete type=2 #19
+2026/12/24-17:25:30.773 4e2c Delete type=2 #22
+2026/12/24-17:25:30.773 4e2c Delete type=2 #24

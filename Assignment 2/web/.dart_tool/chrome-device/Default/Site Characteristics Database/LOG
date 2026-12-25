@@ -1,3 +1,32 @@
-2025/11/15-00:41:17.476 40ef4f Reusing MANIFEST /private/var/folders/g1/v4bjvmf907759ynmgzqlncjc0000gn/T/flutter_tools.SE9SSt/flutter_tools_chrome_device.TXbfXB/Default/Site Characteristics Database/MANIFEST-000001
-2025/11/15-00:41:17.476 40ef4f Recovering log #3
-2025/11/15-00:41:17.476 40ef4f Reusing old log /private/var/folders/g1/v4bjvmf907759ynmgzqlncjc0000gn/T/flutter_tools.SE9SSt/flutter_tools_chrome_device.TXbfXB/Default/Site Characteristics Database/000003.log 
+2026/12/24-17:25:30.706 66f4 Reusing MANIFEST C:\Users\30697\AppData\Local\Temp\flutter_tools.12908964\flutter_tools_chrome_device.f0f18707\Default\Site Characteristics Database/MANIFEST-000001
+2026/12/24-17:25:30.716 66f4 Recovering log #3
+2026/12/24-17:25:30.716 66f4 Level-0 table #27: started
+2026/12/24-17:25:30.719 66f4 Level-0 table #27: 439 bytes OK
+2026/12/24-17:25:30.723 66f4 Recovering log #6
+2026/12/24-17:25:30.723 66f4 Level-0 table #28: started
+2026/12/24-17:25:30.726 66f4 Level-0 table #28: 372 bytes OK
+2026/12/24-17:25:30.734 66f4 Recovering log #10
+2026/12/24-17:25:30.734 66f4 Level-0 table #29: started
+2026/12/24-17:25:30.739 66f4 Level-0 table #29: 165 bytes OK
+2026/12/24-17:25:30.744 66f4 Recovering log #15
+2026/12/24-17:25:30.744 66f4 Level-0 table #30: started
+2026/12/24-17:25:30.747 66f4 Level-0 table #30: 318 bytes OK
+2026/12/24-17:25:30.751 66f4 Recovering log #24
+2026/12/24-17:25:30.752 66f4 Reusing old log C:\Users\30697\AppData\Local\Temp\flutter_tools.12908964\flutter_tools_chrome_device.f0f18707\Default\Site Characteristics Database/000024.log 
+2026/12/24-17:25:30.753 66f4 Delete type=0 #3
+2026/12/24-17:25:30.753 66f4 Delete type=0 #6
+2026/12/24-17:25:30.753 66f4 Delete type=0 #10
+2026/12/24-17:25:30.753 66f4 Delete type=2 #11
+2026/12/24-17:25:30.753 66f4 Delete type=2 #12
+2026/12/24-17:25:30.753 66f4 Delete type=2 #13
+2026/12/24-17:25:30.753 66f4 Delete type=0 #15
+2026/12/24-17:25:30.753 66f4 Delete type=2 #18
+2026/12/24-17:25:30.757 7978 Compacting 4@0 + 1@1 files
+2026/12/24-17:25:30.765 7978 Generated table #31@0: 5 keys, 382 bytes
+2026/12/24-17:25:30.765 7978 Compacted 4@0 + 1@1 files => 382 bytes
+2026/12/24-17:25:30.766 7978 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/24-17:25:30.766 7978 Delete type=2 #25
+2026/12/24-17:25:30.766 7978 Delete type=2 #27
+2026/12/24-17:25:30.766 7978 Delete type=2 #28
+2026/12/24-17:25:30.767 7978 Delete type=2 #29
+2026/12/24-17:25:30.767 7978 Delete type=2 #30

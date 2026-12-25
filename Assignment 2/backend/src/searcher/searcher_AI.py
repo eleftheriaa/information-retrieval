@@ -1,4 +1,3 @@
-# GROQ_API_KEY = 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, saved in the environment
 #  variables.
 """Enhanced BM25 Searcher with AI capabilities.
 
